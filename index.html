@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD JavaScript</title>
+    <link rel="stylesheet" href="src/styles.css">
+  </head>
+  <body>
+    <div id="app">
+      <h1>JavaScript CRUD</h1>
+
+      <form action="#" id="form" enctype="multipart/form-data">
+
+        <input type="text" name="name" id="name" placeholder="Nombre" required/>
+        <input type="email" name="email" id="email" placeholder="Email" required/>
+
+        <button type="submit" id="submit">Añadir</button>
+      </form>
+
+      <ul id="user-list" class="list">
+      </ul>
+
+   
+
+    </div>
+    <script type="module" src="/src/crud.js"></script>
+  </body>
+</html>
